@@ -72,7 +72,7 @@ Environment variables for `parafrase_murah.py`:
 | Variable | Default | Meaning |
 |---|---|---|
 | `PARAFRASE_URL` | `http://127.0.0.1:20128/v1/chat/completions` | Chat completions endpoint |
-| `PARAFRASE_MODEL` | `ai-hub/deepseek-v4.1-flash` | Model id; any OpenAI-compatible model works |
+| `PARAFRASE_MODEL` | `deepseek-v4.1-flash` | Model id; any OpenAI-compatible model works |
 | `PARAFRASE_EFFORT` | `low` | `reasoning_effort` passed through (`low`, not `none`) |
 | `PARAFRASE_DETIK` | `420` | Wall-clock budget in seconds |
 | `LITELLM_API_KEY` | reads `~/.config/jev/key` | Bearer token; never stored in the repo |
